@@ -444,18 +444,3 @@ Or use the frontend interface at http://localhost:3000
 - [Order Service README](./backend/order-service/README.md)
 - [Frontend README](./frontend/README.md)
 
-## 🤝 Contributing
-
-When adding new features:
-1. Create feature branch
-2. Implement changes in appropriate service
-3. Update DTOs and validation
-4. Update API Gateway routes if needed
-5. Update frontend components
-6. Test all affected endpoints
-7. Update relevant README files
-8. Create pull request
-
-## 📄 License
-
-MIT License - See individual service READMEs for details
