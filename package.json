@@ -1,0 +1,17 @@
+{
+  "name": "revest-solutions",
+  "version": "1.0.0",
+  "description": "Microservices architecture with NestJS backend and Next.js frontend",
+  "scripts": {
+    "install:all": "npm install --prefix backend/api-gateway && npm install --prefix backend/order-service && npm install --prefix backend/product-service && npm install --prefix backend/user-service && npm install --prefix frontend",
+    "dev:gateway": "npm run start:dev --prefix backend/api-gateway",
+    "dev:orders": "npm run start:dev --prefix backend/order-service",
+    "dev:products": "npm run start:dev --prefix backend/product-service",
+    "dev:users": "npm run start:dev --prefix backend/user-service",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:all": "npm run build --prefix backend/api-gateway && npm run build --prefix backend/order-service && npm run build --prefix backend/product-service && npm run build --prefix backend/user-service && npm run build --prefix frontend"
+  },
+  "keywords": ["microservices", "nestjs", "nextjs"],
+  "author": "",
+  "license": "ISC"
+}
